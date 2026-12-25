@@ -813,3 +813,7 @@ projects:
   - name: Higgs
     github_id: panbanda/higgs
     category: "apps"
+  - name: qnsai-constraint-bench
+    github_id: ofraMesseJ/qnsai-constraint-bench
+    category: "mlops"
+    description: "Zero-dependency Rust 2021 neuro-symbolic safety verifier (288.9 ns/op) with C-ABI FFI and a ROS 2 wrapper for autonomous robotics."
